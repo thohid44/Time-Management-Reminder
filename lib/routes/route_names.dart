@@ -1,0 +1,33 @@
+abstract final class RouteNames {
+  static const String splash = '/splash';
+  static const String onboarding = '/onboarding';
+  static const String home = '/home';
+  static const String notes = '/notes';
+  static const String notesCreate = '/notes/create';
+  static const String notesDetail = '/notes/:id';
+  static const String notesEdit = '/notes/:id/edit';
+  static const String reminder = '/reminder';
+  static const String reminderCreate = '/reminder/create';
+  static const String reminderDetail = '/reminder/:id';
+  static const String alarm = '/alarm';
+  static const String alarmCreate = '/alarm/create';
+  static const String alarmEdit = '/alarm/:id/edit';
+  static const String calendar = '/calendar';
+  static const String todo = '/todo';
+  static const String todoCreate = '/todo/create';
+  static const String habit = '/habit';
+  static const String journal = '/journal';
+  static const String journalCreate = '/journal/create';
+  static const String expense = '/expense';
+  static const String medicine = '/medicine';
+  static const String medicineCreate = '/medicine/create';
+  static const String pomodoro = '/pomodoro';
+  static const String statistics = '/statistics';
+  static const String search = '/search';
+  static const String settings = '/settings';
+  static const String profile = '/profile';
+  static const String about = '/about';
+  static const String privacy = '/privacy';
+  static const String terms = '/terms';
+  static const String bootstrap = '/';
+}
